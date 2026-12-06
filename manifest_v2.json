@@ -20,13 +20,28 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "无偿赞助😍",
+      "url": "https://ifdian.net/item/c666c014af4c11f194615254001e7c00",
+      "icon": "globe"
+    },
+    {
+      "title": "旧版本下载",
+      "url": "https://www.bandbbs.cn/resources/8795/",
+      "icon": "download-simple"
+    }
+  ],
   "downloads": {
     "xmrw5": {
-      "version": "1.8.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.8.3.rpk",
-      "versionCode": 29,
+      "version": "1.9.0",
+      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
+      "versionCode": 35,
       "updatelogs": [
+        {
+          "version": "1.9.0",
+          "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
+        },
         {
           "version": "1.8.3",
           "content": "放大了暂停按钮\n修复了9/10/11初次打开显示异常的问题\n尝试优化\ntips:若开启空翻动画建议搭配2方块渲染,降低卡顿"
@@ -42,10 +57,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.8.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.8.3.rpk",
-      "versionCode": 29,
+      "version": "1.9.0",
+      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
+      "versionCode": 35,
       "updatelogs": [
+        {
+          "version": "1.9.0",
+          "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
+        },
         {
           "version": "1.8.3",
           "content": "放大了暂停按钮\n修复了9/10/11初次打开显示异常的问题\n尝试优化\ntips:若开启空翻动画建议搭配2方块渲染,降低卡顿"
@@ -61,10 +80,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.8.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.8.3.rpk",
-      "versionCode": 29,
+      "version": "1.9.0",
+      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
+      "versionCode": 35,
       "updatelogs": [
+        {
+          "version": "1.9.0",
+          "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
+        },
         {
           "version": "1.8.3",
           "content": "放大了暂停按钮\n修复了9/10/11初次打开显示异常的问题\n尝试优化\ntips:若开启空翻动画建议搭配2方块渲染,降低卡顿"
@@ -80,10 +103,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.8.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.8.3.rpk",
-      "versionCode": 29,
+      "version": "1.9.0",
+      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
+      "versionCode": 35,
       "updatelogs": [
+        {
+          "version": "1.9.0",
+          "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
+        },
         {
           "version": "1.8.3",
           "content": "放大了暂停按钮\n修复了9/10/11初次打开显示异常的问题\n尝试优化\ntips:若开启空翻动画建议搭配2方块渲染,降低卡顿"
@@ -99,10 +126,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.8.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.8.3.rpk",
-      "versionCode": 29,
+      "version": "1.9.0",
+      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
+      "versionCode": 35,
       "updatelogs": [
+        {
+          "version": "1.9.0",
+          "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
+        },
         {
           "version": "1.8.3",
           "content": "放大了暂停按钮\n修复了9/10/11初次打开显示异常的问题\n尝试优化\ntips:若开启空翻动画建议搭配2方块渲染,降低卡顿"
@@ -118,10 +149,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.8.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.8.3.rpk",
-      "versionCode": 29,
+      "version": "1.9.0",
+      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
+      "versionCode": 35,
       "updatelogs": [
+        {
+          "version": "1.9.0",
+          "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
+        },
         {
           "version": "1.8.3",
           "content": "放大了暂停按钮\n修复了9/10/11初次打开显示异常的问题\n尝试优化\ntips:若开启空翻动画建议搭配2方块渲染,降低卡顿"
@@ -137,10 +172,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.8.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.8.3.rpk",
-      "versionCode": 29,
+      "version": "1.9.0",
+      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
+      "versionCode": 35,
       "updatelogs": [
+        {
+          "version": "1.9.0",
+          "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
+        },
         {
           "version": "1.8.3",
           "content": "放大了暂停按钮\n修复了9/10/11初次打开显示异常的问题\n尝试优化\ntips:若开启空翻动画建议搭配2方块渲染,降低卡顿"
@@ -156,10 +195,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.8.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.8.3.rpk",
-      "versionCode": 29,
+      "version": "1.9.0",
+      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
+      "versionCode": 35,
       "updatelogs": [
+        {
+          "version": "1.9.0",
+          "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
+        },
         {
           "version": "1.8.3",
           "content": "放大了暂停按钮\n修复了9/10/11初次打开显示异常的问题\n尝试优化\ntips:若开启空翻动画建议搭配2方块渲染,降低卡顿"
@@ -175,10 +218,14 @@
       ]
     },
     "xmb9": {
-      "version": "1.8.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.8.3.rpk",
-      "versionCode": 29,
+      "version": "1.9.0",
+      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
+      "versionCode": 35,
       "updatelogs": [
+        {
+          "version": "1.9.0",
+          "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
+        },
         {
           "version": "1.8.3",
           "content": "放大了暂停按钮\n修复了9/10/11初次打开显示异常的问题\n尝试优化\ntips:若开启空翻动画建议搭配2方块渲染,降低卡顿"
@@ -194,10 +241,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.8.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.8.3.rpk",
-      "versionCode": 29,
+      "version": "1.9.0",
+      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
+      "versionCode": 35,
       "updatelogs": [
+        {
+          "version": "1.9.0",
+          "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
+        },
         {
           "version": "1.8.3",
           "content": "放大了暂停按钮\n修复了9/10/11初次打开显示异常的问题\n尝试优化\ntips:若开启空翻动画建议搭配2方块渲染,降低卡顿"
