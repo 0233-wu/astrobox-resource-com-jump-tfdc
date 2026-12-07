@@ -34,10 +34,14 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.9.0",
-      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
-      "versionCode": 35,
+      "version": "1.10.2",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
+      "versionCode": 44,
       "updatelogs": [
+        {
+          "version": "1.10.2",
+          "content": "1.加入了多个设置项,自行配置以满足自身要求"
+        },
         {
           "version": "1.9.0",
           "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
@@ -57,10 +61,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.9.0",
-      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
-      "versionCode": 35,
+      "version": "1.10.2",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
+      "versionCode": 44,
       "updatelogs": [
+        {
+          "version": "1.10.2",
+          "content": "1.加入了多个设置项,自行配置以满足自身要求"
+        },
         {
           "version": "1.9.0",
           "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
@@ -80,10 +88,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.9.0",
-      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
-      "versionCode": 35,
+      "version": "1.10.2",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
+      "versionCode": 44,
       "updatelogs": [
+        {
+          "version": "1.10.2",
+          "content": "1.加入了多个设置项,自行配置以满足自身要求"
+        },
         {
           "version": "1.9.0",
           "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
@@ -103,10 +115,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.9.0",
-      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
-      "versionCode": 35,
+      "version": "1.10.2",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
+      "versionCode": 44,
       "updatelogs": [
+        {
+          "version": "1.10.2",
+          "content": "1.加入了多个设置项,自行配置以满足自身要求"
+        },
         {
           "version": "1.9.0",
           "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
@@ -126,10 +142,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.9.0",
-      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
-      "versionCode": 35,
+      "version": "1.10.2",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
+      "versionCode": 44,
       "updatelogs": [
+        {
+          "version": "1.10.2",
+          "content": "1.加入了多个设置项,自行配置以满足自身要求"
+        },
         {
           "version": "1.9.0",
           "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
@@ -149,10 +169,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.9.0",
-      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
-      "versionCode": 35,
+      "version": "1.10.2",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
+      "versionCode": 44,
       "updatelogs": [
+        {
+          "version": "1.10.2",
+          "content": "1.加入了多个设置项,自行配置以满足自身要求"
+        },
         {
           "version": "1.9.0",
           "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
@@ -172,10 +196,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.9.0",
-      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
-      "versionCode": 35,
+      "version": "1.10.2",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
+      "versionCode": 44,
       "updatelogs": [
+        {
+          "version": "1.10.2",
+          "content": "1.加入了多个设置项,自行配置以满足自身要求"
+        },
         {
           "version": "1.9.0",
           "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
@@ -195,10 +223,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.9.0",
-      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
-      "versionCode": 35,
+      "version": "1.10.2",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
+      "versionCode": 44,
       "updatelogs": [
+        {
+          "version": "1.10.2",
+          "content": "1.加入了多个设置项,自行配置以满足自身要求"
+        },
         {
           "version": "1.9.0",
           "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
@@ -218,10 +250,14 @@
       ]
     },
     "xmb9": {
-      "version": "1.9.0",
-      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
-      "versionCode": 35,
+      "version": "1.10.2",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
+      "versionCode": 44,
       "updatelogs": [
+        {
+          "version": "1.10.2",
+          "content": "1.加入了多个设置项,自行配置以满足自身要求"
+        },
         {
           "version": "1.9.0",
           "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
@@ -241,10 +277,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.9.0",
-      "file_name": "downloads/com.jump.tfdc.release.1.9.0.rpk",
-      "versionCode": 35,
+      "version": "1.10.2",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
+      "versionCode": 44,
       "updatelogs": [
+        {
+          "version": "1.10.2",
+          "content": "1.加入了多个设置项,自行配置以满足自身要求"
+        },
         {
           "version": "1.9.0",
           "content": "1.改变了旋转动画的显示方式,由轮播图片换为@system.folme,使包体大小降低近50%(仅在9p实机验证,其余设备遇到问题可以加QQ群反馈,并点击旧版本链接下载旧版以补救)\n2.把默认显示方块数量设为2\n3.修复单独关闭旋转动画会导致小人摔倒看起来很奇怪的问题"
