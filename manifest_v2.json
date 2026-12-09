@@ -5,7 +5,6 @@
     "name": "跳一跳",
     "description": "好玩的跳一跳来喽~   交流群:975091865 觉得好玩不妨赞助我一点~  这将支持我继续更新~",
     "preview": [
-      "media/页面 1.png",
       "media/xiaomi_band_pro-2026-11-02-22-04-57.png",
       "media/redmi_watch-2026-10-30-23-13-14.png",
       "media/xiaomi_band_10-2026-10-30-23-13-20.png",
@@ -34,10 +33,14 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.10.2",
-      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
-      "versionCode": 44,
+      "version": "1.10.10",
+      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "versionCode": 52,
       "updatelogs": [
+        {
+          "version": "1.10.10",
+          "content": "1.加入调试模式"
+        },
         {
           "version": "1.10.2",
           "content": "1.加入了多个设置项,自行配置以满足自身要求"
@@ -61,10 +64,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.10.2",
-      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
-      "versionCode": 44,
+      "version": "1.10.10",
+      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "versionCode": 52,
       "updatelogs": [
+        {
+          "version": "1.10.10",
+          "content": "1.加入调试模式"
+        },
         {
           "version": "1.10.2",
           "content": "1.加入了多个设置项,自行配置以满足自身要求"
@@ -88,10 +95,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.10.2",
-      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
-      "versionCode": 44,
+      "version": "1.10.10",
+      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "versionCode": 52,
       "updatelogs": [
+        {
+          "version": "1.10.10",
+          "content": "1.加入调试模式"
+        },
         {
           "version": "1.10.2",
           "content": "1.加入了多个设置项,自行配置以满足自身要求"
@@ -115,10 +126,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.10.2",
-      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
-      "versionCode": 44,
+      "version": "1.10.10",
+      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "versionCode": 52,
       "updatelogs": [
+        {
+          "version": "1.10.10",
+          "content": "1.加入调试模式"
+        },
         {
           "version": "1.10.2",
           "content": "1.加入了多个设置项,自行配置以满足自身要求"
@@ -142,10 +157,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.10.2",
-      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
-      "versionCode": 44,
+      "version": "1.10.10",
+      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "versionCode": 52,
       "updatelogs": [
+        {
+          "version": "1.10.10",
+          "content": "1.加入调试模式"
+        },
         {
           "version": "1.10.2",
           "content": "1.加入了多个设置项,自行配置以满足自身要求"
@@ -169,10 +188,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.10.2",
-      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
-      "versionCode": 44,
+      "version": "1.10.10",
+      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "versionCode": 52,
       "updatelogs": [
+        {
+          "version": "1.10.10",
+          "content": "1.加入调试模式"
+        },
         {
           "version": "1.10.2",
           "content": "1.加入了多个设置项,自行配置以满足自身要求"
@@ -196,10 +219,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.10.2",
-      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
-      "versionCode": 44,
+      "version": "1.10.10",
+      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "versionCode": 52,
       "updatelogs": [
+        {
+          "version": "1.10.10",
+          "content": "1.加入调试模式"
+        },
         {
           "version": "1.10.2",
           "content": "1.加入了多个设置项,自行配置以满足自身要求"
@@ -223,10 +250,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.10.2",
-      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
-      "versionCode": 44,
+      "version": "1.10.10",
+      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "versionCode": 52,
       "updatelogs": [
+        {
+          "version": "1.10.10",
+          "content": "1.加入调试模式"
+        },
         {
           "version": "1.10.2",
           "content": "1.加入了多个设置项,自行配置以满足自身要求"
@@ -250,10 +281,14 @@
       ]
     },
     "xmb9": {
-      "version": "1.10.2",
-      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
-      "versionCode": 44,
+      "version": "1.10.10",
+      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "versionCode": 52,
       "updatelogs": [
+        {
+          "version": "1.10.10",
+          "content": "1.加入调试模式"
+        },
         {
           "version": "1.10.2",
           "content": "1.加入了多个设置项,自行配置以满足自身要求"
@@ -277,10 +312,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.10.2",
-      "file_name": "downloads/com.jump.tfdc.release.1.10.2.rpk",
-      "versionCode": 44,
+      "version": "1.10.10",
+      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "versionCode": 52,
       "updatelogs": [
+        {
+          "version": "1.10.10",
+          "content": "1.加入调试模式"
+        },
         {
           "version": "1.10.2",
           "content": "1.加入了多个设置项,自行配置以满足自身要求"
