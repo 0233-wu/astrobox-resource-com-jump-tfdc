@@ -34,7 +34,7 @@
   "downloads": {
     "xmrw5": {
       "version": "1.10.10",
-      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.10.rpk",
       "versionCode": 52,
       "updatelogs": [
         {
@@ -65,7 +65,7 @@
     },
     "xmrw5xring": {
       "version": "1.10.10",
-      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.10.rpk",
       "versionCode": 52,
       "updatelogs": [
         {
@@ -96,7 +96,7 @@
     },
     "xmrw6": {
       "version": "1.10.10",
-      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.10.rpk",
       "versionCode": 52,
       "updatelogs": [
         {
@@ -127,7 +127,7 @@
     },
     "xmb10nfc": {
       "version": "1.10.10",
-      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.10.rpk",
       "versionCode": 52,
       "updatelogs": [
         {
@@ -158,7 +158,7 @@
     },
     "xmb10": {
       "version": "1.10.10",
-      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.10.rpk",
       "versionCode": 52,
       "updatelogs": [
         {
@@ -189,7 +189,7 @@
     },
     "xmb10p": {
       "version": "1.10.10",
-      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.10.rpk",
       "versionCode": 52,
       "updatelogs": [
         {
@@ -220,7 +220,7 @@
     },
     "xmb11": {
       "version": "1.10.10",
-      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.10.rpk",
       "versionCode": 52,
       "updatelogs": [
         {
@@ -251,7 +251,7 @@
     },
     "xmb11nfc": {
       "version": "1.10.10",
-      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.10.rpk",
       "versionCode": 52,
       "updatelogs": [
         {
@@ -282,7 +282,7 @@
     },
     "xmb9": {
       "version": "1.10.10",
-      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.10.rpk",
       "versionCode": 52,
       "updatelogs": [
         {
@@ -313,7 +313,7 @@
     },
     "xmb9p": {
       "version": "1.10.10",
-      "file_name": "downloads/com.jump.tfdc.debug.1.10.10.rpk",
+      "file_name": "downloads/com.jump.tfdc.release.1.10.10.rpk",
       "versionCode": 52,
       "updatelogs": [
         {
