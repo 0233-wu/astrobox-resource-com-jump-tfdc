@@ -383,5 +383,18 @@
       ]
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        },
+        {
+          "type": "resource",
+          "id": "astrolink"
+        }
+      ]
+    }
+  }
 }
