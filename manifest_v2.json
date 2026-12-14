@@ -33,10 +33,14 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.11.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.11.3.rpk",
-      "versionCode": 56,
+      "version": "1.11.5",
+      "file_name": "downloads/com.jump.tfdc.release.1.11.5.rpk",
+      "versionCode": 58,
       "updatelogs": [
+        {
+          "version": "1.11.5",
+          "content": "1.现在界面可以直接右滑退出了"
+        },
         {
           "version": "1.11.3",
           "content": "1.加入蓝牙联机功能,增进同桌情感,二人轮流跳,谁把小人摔到地上谁就输了(需下载canopus和astrolink模块!)有bug入群反馈!!!!\n2.现在滞空时间可以在100ms-1000ms直接自由选择"
@@ -68,9 +72,9 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.11.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.11.3.rpk",
-      "versionCode": 56,
+      "version": "1.11.5",
+      "file_name": "downloads/com.jump.tfdc.release.1.11.5.rpk",
+      "versionCode": 58,
       "updatelogs": [
         {
           "version": "1.11.3",
@@ -103,9 +107,9 @@
       ]
     },
     "xmrw6": {
-      "version": "1.11.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.11.3.rpk",
-      "versionCode": 56,
+      "version": "1.11.5",
+      "file_name": "downloads/com.jump.tfdc.release.1.11.5.rpk",
+      "versionCode": 58,
       "updatelogs": [
         {
           "version": "1.11.3",
@@ -138,9 +142,9 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.11.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.11.3.rpk",
-      "versionCode": 56,
+      "version": "1.11.5",
+      "file_name": "downloads/com.jump.tfdc.release.1.11.5.rpk",
+      "versionCode": 58,
       "updatelogs": [
         {
           "version": "1.11.3",
@@ -173,9 +177,9 @@
       ]
     },
     "xmb10": {
-      "version": "1.11.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.11.3.rpk",
-      "versionCode": 56,
+      "version": "1.11.5",
+      "file_name": "downloads/com.jump.tfdc.release.1.11.5.rpk",
+      "versionCode": 58,
       "updatelogs": [
         {
           "version": "1.11.3",
@@ -208,9 +212,9 @@
       ]
     },
     "xmb10p": {
-      "version": "1.11.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.11.3.rpk",
-      "versionCode": 56,
+      "version": "1.11.5",
+      "file_name": "downloads/com.jump.tfdc.release.1.11.5.rpk",
+      "versionCode": 58,
       "updatelogs": [
         {
           "version": "1.11.3",
@@ -243,9 +247,9 @@
       ]
     },
     "xmb11": {
-      "version": "1.11.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.11.3.rpk",
-      "versionCode": 56,
+      "version": "1.11.5",
+      "file_name": "downloads/com.jump.tfdc.release.1.11.5.rpk",
+      "versionCode": 58,
       "updatelogs": [
         {
           "version": "1.11.3",
@@ -278,9 +282,9 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.11.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.11.3.rpk",
-      "versionCode": 56,
+      "version": "1.11.5",
+      "file_name": "downloads/com.jump.tfdc.release.1.11.5.rpk",
+      "versionCode": 58,
       "updatelogs": [
         {
           "version": "1.11.3",
@@ -313,9 +317,9 @@
       ]
     },
     "xmb9": {
-      "version": "1.11.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.11.3.rpk",
-      "versionCode": 56,
+      "version": "1.11.5",
+      "file_name": "downloads/com.jump.tfdc.release.1.11.5.rpk",
+      "versionCode": 58,
       "updatelogs": [
         {
           "version": "1.11.3",
@@ -348,9 +352,9 @@
       ]
     },
     "xmb9p": {
-      "version": "1.11.3",
-      "file_name": "downloads/com.jump.tfdc.release.1.11.3.rpk",
-      "versionCode": 56,
+      "version": "1.11.5",
+      "file_name": "downloads/com.jump.tfdc.release.1.11.5.rpk",
+      "versionCode": 58,
       "updatelogs": [
         {
           "version": "1.11.3",
